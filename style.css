@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.maincontainer {
+    background: rgba(255, 255, 255, 0.1); /* Glass-morphism */
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 380px; 
+    padding: 40px 25px;
+    border-radius: 35px;
+    text-align: center;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.searchbar {
+    width: 100%;
+    display: flex;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.searchbar:focus-within {
+    background: #fff;
+    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+.searchimg {
+    height: 20px;
+    width: 20px;
+    margin-right: 12px;
+}
+
+.text {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: transparent;
+    color: #333;
+}
+
+.cloudimg {
+    width: 170px;
+    margin: 10px 0;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));
+}
+
+/* --- FOOTER FIXES --- */
+.footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-around; /* Elements ko balance karne ke liye */
+    align-items: center;
+    margin-top: auto; /* Footer ko card ke bottom mein push karega */
+    padding-top: 20px;
+}
+
+/* Humidity aur Wind Container ko fix kiya */
+.humidity, .windspeed {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+
+
+
+.humidity::before { content: "Humidity"; font-size: 12px; opacity: 0.7; font-weight: 400; }
+.windspeed::before { content: "Wind Speed"; font-size: 12px; opacity: 0.7; font-weight: 400; }
+
+/* Icons size and look */
+.humidityimg, .windimg {
+    
+    margin-bottom: 5px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.humidityimg:hover, .windimg:hover {
+    transform: translateY(-5px);
+}
+.humidityimg{
+    width: 40px;
+    height: auto;
+}
+.windimg {
+ width: 50px;
+ height: 50px;
+}
+@media (max-width: 400px) {
+    .maincontainer { width: 90%; height: auto; padding: 30px 20px; }
+}
+.midtext{
+    color: white;
+    font-size: 30px;
+}
+button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #5f8cff, #6dd5fa);
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
